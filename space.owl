@@ -1,0 +1,641 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration/"
+     xml:base="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:space_exploration="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#analysed -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#analysed">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#visited"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SpaceProbe"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#CelestialBody"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#performed"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#detectedOn"/>
+        </owl:propertyChainAxiom>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#containsElement -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#containsElement">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#CelestialBody"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#hasDetection"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#identifies"/>
+        </owl:propertyChainAxiom>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#detectedElement -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#detectedElement">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SpaceProbe"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#performed"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#identifies"/>
+        </owl:propertyChainAxiom>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#detectedOn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#detectedOn">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#hasDetection"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#CelestialBody"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#hasDetection -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#hasDetection">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#CelestialBody"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#hasInstrument -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#hasInstrument">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SpaceProbe"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Instrument"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#identifies -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#identifies">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#instrumentUsedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#instrumentUsedIn">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#usedInstrument"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Instrument"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#performed -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#performed">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SpaceProbe"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#hasInstrument"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#instrumentUsedIn"/>
+        </owl:propertyChainAxiom>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#usedInstrument -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#usedInstrument">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Instrument"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#visited -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#visited">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SpaceProbe"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#CelestialBody"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#AnalysedCelestialBody -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#AnalysedCelestialBody">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#CelestialBody"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#hasDetection"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#identifies"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Asteroid -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Asteroid">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#CelestialBody"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#CelestialBody -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#CelestialBody"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalAnalysisProbe -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalAnalysisProbe">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SpaceProbe"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#performed"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#identifies"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Comet -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Comet">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#CelestialBody"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Instrument -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Instrument"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Lander -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Lander">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SpaceProbe"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NaturalSatellite -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NaturalSatellite">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#CelestialBody"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Orbiter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Orbiter">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SpaceProbe"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Planet -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Planet">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#CelestialBody"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Rover -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Rover">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SpaceProbe"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SpaceProbe -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SpaceProbe"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Argon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Argon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Carbon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Carbon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChangE2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChangE2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Orbiter"/>
+        <space_exploration:visited rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Toutatis"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Curiosity -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Curiosity">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Rover"/>
+        <space_exploration:hasInstrument rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SAM"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Det_67P -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Det_67P">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+        <space_exploration:detectedOn rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#67P_ChuryumovGerasimenko"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Carbon"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Hydrogen"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Nitrogen"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Oxygen"/>
+        <space_exploration:usedInstrument rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ROSINA"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Det_Eros -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Det_Eros">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+        <space_exploration:detectedOn rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Eros"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Magnesium"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Silicon"/>
+        <space_exploration:usedInstrument rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NEAR_XRS"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Det_Ganymede -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Det_Ganymede">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+        <space_exploration:detectedOn rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Ganymede"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Hydrogen"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Oxygen"/>
+        <space_exploration:usedInstrument rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NIMS"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Det_Mars -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Det_Mars">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+        <space_exploration:detectedOn rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Mars"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Argon"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Carbon"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Nitrogen"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Oxygen"/>
+        <space_exploration:usedInstrument rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SAM"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Det_Mars_Viking1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Det_Mars_Viking1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+        <space_exploration:detectedOn rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Mars"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Argon"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Carbon"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Nitrogen"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Oxygen"/>
+        <space_exploration:usedInstrument rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Viking1_GCMS"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Det_Titan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Det_Titan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+        <space_exploration:detectedOn rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Titan"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Carbon"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Hydrogen"/>
+        <space_exploration:identifies rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Nitrogen"/>
+        <space_exploration:usedInstrument rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#GCMS"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Eros -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Eros">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Asteroid"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#GCMS -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#GCMS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Instrument"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Galileo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Galileo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Orbiter"/>
+        <space_exploration:hasInstrument rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NIMS"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Ganymede -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Ganymede">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NaturalSatellite"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Huygens -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Huygens">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Lander"/>
+        <space_exploration:hasInstrument rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#GCMS"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Hydrogen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Hydrogen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Magnesium -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Magnesium">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Mars -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Mars">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Planet"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NEARShoemaker -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NEARShoemaker">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Orbiter"/>
+        <space_exploration:hasInstrument rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NEAR_XRS"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NEAR_XRS -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NEAR_XRS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Instrument"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NIMS -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NIMS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Instrument"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Nitrogen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Nitrogen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Oxygen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Oxygen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ROSINA -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ROSINA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Instrument"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Rosetta -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Rosetta">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Orbiter"/>
+        <space_exploration:hasInstrument rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ROSINA"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SAM -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SAM">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Instrument"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Silicon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Silicon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Titan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Titan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NaturalSatellite"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Toutatis -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Toutatis">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Asteroid"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Viking1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Viking1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Lander"/>
+        <space_exploration:hasInstrument rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Viking1_GCMS"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Viking1_GCMS -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Viking1_GCMS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Instrument"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#67P_ChuryumovGerasimenko -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#67P_ChuryumovGerasimenko">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Comet"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Asteroid"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Comet"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#NaturalSatellite"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Planet"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#CelestialBody"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#ChemicalElement"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Detection"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Instrument"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#SpaceProbe"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Lander"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Orbiter"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/jeremy/ontologies/2026/11/space_exploration#Rover"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
